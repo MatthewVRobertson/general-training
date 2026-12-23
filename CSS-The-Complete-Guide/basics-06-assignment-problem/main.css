@@ -1,0 +1,27 @@
+* {
+    font-family: sans-serif;
+}
+
+.second-li-code {
+    color:green
+}
+
+h1 {
+    color: blue;
+    font-family: sans-serif;
+}
+
+code {
+    color:red;
+    font-family: monospace;
+}
+
+li + li {
+    color:white;
+    background-color: black;
+}
+
+ol li {
+    color:white;
+    background-color: black;
+}
